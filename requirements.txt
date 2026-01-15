@@ -1,0 +1,49 @@
+# UAR-NVC Requirements
+# Alternative to conda environment: pip install -r requirements.txt
+# Recommended: Use environment.yml for better reproducibility
+
+# Core Deep Learning
+torch==2.2.1
+torchvision==0.17.1
+torchaudio==2.2.1
+
+# Distributed Training
+accelerate==0.28.0
+deepspeed==0.14.0
+
+# Video Compression
+compressai==1.2.4
+torchac==0.9.3
+constriction==0.3.5
+dahuffman==0.4.1
+
+# Video Processing
+av==11.0.0
+decord==0.6.0
+opencv-python==4.10.0.84
+pytorchvideo==0.1.5
+
+# Neural Network Utilities
+timm==0.9.16
+einops==0.8.1
+pytorch-msssim==1.0.0
+torchinfo
+torchsummary
+
+# Optimization
+adan-pytorch==0.1.0
+
+# Scientific Computing
+numpy==1.26.4
+scipy==1.12.0
+pandas==2.2.1
+
+# Experiment Management
+tensorboard==2.16.2
+tensorboardx==2.6.2.2
+yacs==0.1.8
+easydict==1.13
+
+# Utilities
+tqdm==4.66.2
+pyyaml
